@@ -982,7 +982,7 @@ function App() {
 				<WeddingDetails onPreview={preview} />
 				<WeddingMap />
 				<WeddingRsvp />
-				<WeddingGifts />
+				{/* <WeddingGifts /> */}
 			</main>
 			<footer className="site-footer">
 				<span>
