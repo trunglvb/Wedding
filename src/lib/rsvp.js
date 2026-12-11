@@ -1,6 +1,3 @@
-export const RSVP_ENDPOINT =
-	"https://script.google.com/macros/s/AKfycbyIRelSCiMre3Dx4yNvSl4oMNFn_Do-JXzVrI2-4FNRjMJgTfUdKvjOsuww1ytKGpxQqA/exec";
-
 export function normalizeRsvp(values) {
 	const name = String(values.name || "").trim();
 	const phone = String(values.phone || "")
